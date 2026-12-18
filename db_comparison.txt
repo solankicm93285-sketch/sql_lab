@@ -1,0 +1,10 @@
+Database Comparison
+
+| Database | Licence | Needs a server (yes or no) | One real use |
+|---|---|---|---|
+| MySQL | GPLv2 or commercial licence | Yes | Website applications |
+| PostgreSQL | PostgreSQL Licence (open source) | Yes | Business applications |
+| Oracle | Proprietary commercial licence | Yes | Enterprise applications |
+| SQLite | Public domain | No | Mobile applications |
+
+Chosen for the bus pass system: MySQL

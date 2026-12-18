@@ -1,0 +1,45 @@
+<mxfile host="app.diagrams.net" agent="ChatGPT">
+  <diagram id="bus-pass-erd" name="Bus Pass Tables">
+    <mxGraphModel dx="1120" dy="648" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="650" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;" value="CITY BUS PASS SYSTEM — TABLE RELATIONSHIPS" vertex="1">
+          <mxGeometry height="40" width="700" x="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="h0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=15;align=center;" value="PASSENGERS" vertex="1">
+          <mxGeometry height="34" width="270" x="60" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="t0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=12;align=left;verticalAlign=top;spacing=8;" value="passenger_id (PK) full_name age city phone  Sample rows: P001 | Aarav Shah | 22 | Ahmedabad | 9876501001 P002 | Diya Patel | 19 | Surat | 9876501002 P003 | Kabir Mehta | 25 | Vadodara | 9876501003" vertex="1">
+          <mxGeometry height="216" width="270" x="60" y="194" as="geometry" />
+        </mxCell>
+        <mxCell id="h1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=15;align=center;" value="PASSES" vertex="1">
+          <mxGeometry height="34" width="300" x="450" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="t1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=12;align=left;verticalAlign=top;spacing=8;" value="pass_id (PK) passenger_id (FK) route_id (FK) pass_type valid_until  Sample rows: B101 | P001 | R01 | Monthly | 2027-01-31 B102 | P001 | R02 | Student | 2027-02-28 B103 | P002 | R01 | Monthly | 2027-01-31" vertex="1">
+          <mxGeometry height="236" width="300" x="450" y="194" as="geometry" />
+        </mxCell>
+        <mxCell id="h2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=15;align=center;" value="ROUTES" vertex="1">
+          <mxGeometry height="34" width="270" x="870" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="t2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=12;align=left;verticalAlign=top;spacing=8;" value="route_id (PK) route_name start_city end_city fare  Sample rows: R01 | Route A | Ahmedabad | Gandhinagar | 30 R02 | Route B | Surat | Navsari | 25 R03 | Route C | Vadodara | Anand | 20" vertex="1">
+          <mxGeometry height="216" width="270" x="870" y="194" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="t0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;fontSize=12;labelBackgroundColor=#ffffff;" target="t1" value="one-to-many (1:N)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="370" y="280" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="t2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;fontSize=12;labelBackgroundColor=#ffffff;" target="t1" value="one-to-many (1:N)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="810" y="350" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
